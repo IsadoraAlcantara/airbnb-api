@@ -94,7 +94,7 @@ class Command(BaseCommand):
             )
 
             # Cria entre 2 e 4 imagens por acomodação
-            for idx in range(1, random.randint(3, 5)):
+            for idx in range(1, random.randint(1, 6)):
                 ImagemAcomodacao.objects.create(
                     acomodacao=acomodacao,
                     imagem=gerar_imagem_ficticia(f"acom_{acomodacao.id}_{idx}.jpg"),
